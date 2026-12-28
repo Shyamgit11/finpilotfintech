@@ -1,0 +1,25 @@
+# dependencies and builds
+node_modules/
+dist/
+dist-single/
+*.tsbuildinfo
+
+# environment and secrets: only the placeholder file is committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+supabase/.temp/
+supabase/.branches/
+
+# test output
+test-results/
+playwright-report/
+coverage/
+
+# editor and OS
+.DS_Store
+.idea/
+.vscode/
+*.log
