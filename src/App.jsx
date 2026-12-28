@@ -11,6 +11,8 @@ const PAGES = {
   dashboard: lazy(() => import('./pages/Dashboard')),
   expenses: lazy(() => import('./pages/Expenses')),
   portfolio: lazy(() => import('./pages/Portfolio')),
+  'net-worth': lazy(() => import('./pages/NetWorth')),
+  sip: lazy(() => import('./pages/SipCalculator')),
   account: lazy(() => import('./pages/Account')),
 }
 const ROUTES = [...NAV.map((n) => n.id), 'account']
