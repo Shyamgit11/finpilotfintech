@@ -10,6 +10,7 @@ import SignIn from './pages/SignIn'
 const PAGES = {
   dashboard: lazy(() => import('./pages/Dashboard')),
   expenses: lazy(() => import('./pages/Expenses')),
+  portfolio: lazy(() => import('./pages/Portfolio')),
   account: lazy(() => import('./pages/Account')),
 }
 const ROUTES = [...NAV.map((n) => n.id), 'account']
