@@ -47,7 +47,7 @@ export function buildFacts(data, now = today()) {
     comparisonMonths: priorMonths.length,
     cash: cashflow(rows),
     categories,
-    largest: [...expenses].filter((t) => !FIXED_CATEGORIES.includes(t.category)).sort((a, b) => b.amount - a.amount)[0] ?? null,
+    largest: [...expenses].filter((t) => ![...FIXED_CATEGORIES, 'Family', 'Health'].includes(t.category)).sort((a, b) => b.amount - a.amount)[0] ?? null,
     fixed: sum(expenses.filter((t) => FIXED_CATEGORIES.includes(t.category)).map((t) => t.amount)),
     averageExpenses,
     liquid,
