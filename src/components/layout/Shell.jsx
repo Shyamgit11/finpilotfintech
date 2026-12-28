@@ -7,6 +7,7 @@ export const NAV = [
   { id: 'expenses', label: 'Expenses', icon: ReceiptIndianRupee, group: 'Your money' },
   { id: 'portfolio', label: 'Portfolio', icon: ChartNoAxesCombined, group: 'Your money' },
   { id: 'net-worth', label: 'Net worth', icon: Scale, group: 'Your money' },
+  { id: 'analyst', label: 'AI analyst', icon: Sparkles, group: 'Your money' },
   { id: 'sip', label: 'SIP calculator', icon: Calculator, group: 'What if', projected: true },
   { id: 'simulator', label: 'Simulator', icon: FlaskConical, group: 'What if', projected: true },
 ]

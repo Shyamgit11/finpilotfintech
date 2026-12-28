@@ -12,6 +12,7 @@ const PAGES = {
   expenses: lazy(() => import('./pages/Expenses')),
   portfolio: lazy(() => import('./pages/Portfolio')),
   'net-worth': lazy(() => import('./pages/NetWorth')),
+  analyst: lazy(() => import('./pages/Analyst')),
   sip: lazy(() => import('./pages/SipCalculator')),
   simulator: lazy(() => import('./pages/Simulator')),
   account: lazy(() => import('./pages/Account')),
