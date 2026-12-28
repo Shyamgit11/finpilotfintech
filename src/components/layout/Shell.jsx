@@ -4,6 +4,7 @@ import { IconButton } from '../ui'
 
 export const NAV = [
   { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard, group: 'Your money' },
+  { id: 'expenses', label: 'Expenses', icon: ReceiptIndianRupee, group: 'Your money' },
 ]
 
 export const Logo = () => (
