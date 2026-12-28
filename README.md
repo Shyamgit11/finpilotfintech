@@ -1,5 +1,7 @@
 # FinPilot
 
+[Live demo](https://shyamgit11.github.io/finpilotfintech/)
+
 A personal finance and investment dashboard for Indian households. Track income, spending, holdings and net worth in rupees, ask an analyst what the numbers say, and test SIP and investment plans.
 
 It opens in a working demo mode with sample data. No account or API key is needed. Add a Supabase project to turn on sign-in and cloud storage.
@@ -94,8 +96,8 @@ The monthly return `i` is the annual rate ÷ 12 by default, as in most SIP calcu
 You need Node.js 20.19 or later.
 
 ```bash
-git clone https://github.com/Shyamgit11/finpilot-ai-fintech.git
-cd finpilot-ai-fintech
+git clone https://github.com/Shyamgit11/finpilotfintech.git
+cd finpilotfintech
 npm install
 npm run dev
 ```
