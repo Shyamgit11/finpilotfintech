@@ -94,7 +94,7 @@ The monthly return `i` is the annual rate ÷ 12 by default, as in most SIP calcu
 You need Node.js 20.19 or later.
 
 ```bash
-git clone https://github.com/<your-username>/finpilot-ai-fintech.git
+git clone https://github.com/Shyamgit11/finpilot-ai-fintech.git
 cd finpilot-ai-fintech
 npm install
 npm run dev
