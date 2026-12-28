@@ -8,6 +8,7 @@ export const NAV = [
   { id: 'portfolio', label: 'Portfolio', icon: ChartNoAxesCombined, group: 'Your money' },
   { id: 'net-worth', label: 'Net worth', icon: Scale, group: 'Your money' },
   { id: 'sip', label: 'SIP calculator', icon: Calculator, group: 'What if', projected: true },
+  { id: 'simulator', label: 'Simulator', icon: FlaskConical, group: 'What if', projected: true },
 ]
 
 export const Logo = () => (
